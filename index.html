@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>System Alert</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { background:#000; color:#f00; font-family:sans-serif; text-align:center; padding:40px; }
+    h1 { font-size:24px; animation: blink 1s infinite; }
+    @keyframes blink { 50% { opacity:0; } }
+    .countdown { font-size:20px; margin-top:20px; }
+    .btn { margin-top:30px; padding:12px 20px; background:#f00; color:#fff; border:none; font-size:16px; border-radius:8px; }
+    .reveal { display:none; margin-top:30px; color:#0f0; font-size:18px; }
+  </style>
+</head>
+<body>
+  <h1>⚠️ VIRUS DETECTED ⚠️</h1>
+  <p>System files compromised…</p>
+  <p class="countdown">Deleting files in: 10… 9… 8…</p>
+  <button class="btn" onclick="document.getElementById('msg').style.display='block'">Stop Virus</button>
+  <div id="msg" class="reveal">😂 Gotcha! Your device is safe.</div>
+</body>
+</html>
